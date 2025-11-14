@@ -20,6 +20,7 @@ export default function Page() {
 						className="w-full"
 						target="_blank"
 					>
+						
 						<Button variant="classic" className="w-full" size="4">
 							Developer Docs
 						</Button>
